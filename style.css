@@ -1,0 +1,30 @@
+/* selector pr etiqueta */
+h1 {
+    color: red;
+    text-align: center;
+}
+
+
+/* article p{
+    color: green;
+}   
+article h2 {
+    color: purple;
+} */
+
+
+
+/* selector por clase */
+.texto {
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-align: justify;
+}
+
+/* selector por id */
+#subtitulo {
+    color: orange;
+    text-align: center;
+}
+
